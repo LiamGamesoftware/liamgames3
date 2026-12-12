@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "presence": {
+      ".read": true,
+      ".indexOn": ["t"],
+      "$sid": {
+        ".write": "$sid.length <= 40",
+        ".validate": "newData.hasChildren(['g', 't']) && newData.child('g').isString() && newData.child('g').val().length <= 64 && newData.child('t').isNumber()"
+      }
+    },
+    "peaks": {
+      ".read": true,
+      "$gid": {
+        ".write": "$gid.length <= 64",
+        ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 100000 && (!data.exists() || newData.val() > data.val())"
+      }
+    }
+  }
+}

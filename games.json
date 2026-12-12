@@ -1,0 +1,94 @@
+{
+  "settings": {
+    "title": "Games",
+    "description": "Free games. Play now.",
+    "counterUrl": "",
+    "presenceTtl": 300,
+    "maxSession": 90,
+    "links": {
+      "games": "https://sites.google.com/view/xvhb",
+      "chat": "https://sites.google.com/view/liamchats/liam-chat?authuser=0"
+    },
+    "tabNames": [
+      "Games",
+      "Home",
+      "New Tab",
+      "Notes",
+      "Math Homework",
+      "Science Project"
+    ]
+  },
+  "games": [
+    {
+      "id": "liamcraft",
+      "name": "Liamcraft",
+      "url": "https://sites.google.com/view/xvhb/games/liamcraft",
+      "image": "https://lh3.googleusercontent.com/rd-d/ALs6j_GrHxhgJgJQmmIlj0-n9hiUzKv_SYYxQbAg_DYq9T72daBAdSHY19wsnxn0tTrZ0z0bZoq5K1kHEWrQB_F4To-oZSsnBOjtFu0FPyW5fn9rVTVlBXvc9ZB_1_qh6NTsepdTQCkIC2n8OBxj0NS2yD9HFmU9ZHd8JYKC8tNPUq9ADX6B684W9zuCssuGecrrkF-GfSsIpEAIoCmiU-pF65EmfglOjECwqqkeQJeeDvs0AUqOJhP2aARFolpWiPmi7dwgnjhB54-lwqKveyCoD7_EpkoV22Sx_W-vxPWR9LU7a1KQjocDVwSsr33F1k1gb8yEDOWGueUWGOuoHx9IX-9p8llU13pTtP7MN60ew1YucUWM2emwVc7-n-qA0RLltAtNH-O8OaMBZUABbVBzhwLAvCJdANPtmpz28tbHc-L-q-kZQXwhjjEppi2L5VjpSY2SkRvwdaX5jm62-Nt6Bw2BJXY_Lfyd-bT2P-D9Hfd9TqWGZVTp1lDuRwxlC-xkEcyTLUuas2EY339q03DywwlDrdaIj5V3IBpQbok1oo63owe1aIw0LE7IdLOA7Hn8C1U8LpxbYP4a9OLpShPkv0WWoAyhSF_PvrPkI9ymuOCa5PyfuetM65VqWuBxHoiE9RW5fa3lXsRUU8ZTNpS--f9qIc0GhY9q8S3mmKad3mZ9nOIA2NnJhQfKysy9cdyzKsmxY5FRnldwID0WoDu98xHqCL6cROLOQ6G4GoIeUdcfPXeC9eZpLT5oHLj9jZf4HWT8h_0csUbuCsMWG703xzOJDXE7ViujMsRUxQyhysHCbrRI-r5f31k5j6hhhHMxja6_b50gyuyevEhF52ixlAsAMUA_b2bTjy3HOiiFPgg3M6NI_f8T2vYzQraj_VuvW1_tZIhmV3kZTE3NfUEoR7mNDaw2Ih73P79Kpgxxvzek-wgnkaoYwNQY2-PAp2orXjyA86MAiRa6dgdsURmg6j1z2t-jFdaA5az9dyue3iHVzD6BHFXYNvOBFNg5-5qx_RhPQwCehxUeGCICCgzDwV5ikSqNaiq1y5hIX83uKhpaMJ9RX6hgm0ysmDjXVrBK88QCDahHaAm0P1ZSxd0yVVCLKco7u9oEMfriubEON7B6gdfpv3AY33xicuQZjRzPQB_dlFtVjiS62IzIZABzaWtYDUri3N2I5N22IKJGQjU=w1920-h945?auditContext=forDisplay",
+      "description": "Explore, mine and build in a blocky sandbox world.",
+      "tags": [
+        "Sandbox",
+        "Building"
+      ]
+    },
+    {
+      "id": "game-2",
+      "name": "Game 2",
+      "url": "https://drive.google.com/uc?export=download&id=16lTWqgPfR_0XFbif9FPBa5VyHfvVgHol",
+      "image": "https://lh3.googleusercontent.com/rd-d/ALs6j_Gs9R4TEKJeOhcwv5xWZXG-W6V4Pukyk1kgE0092eIYEe_q51yKygrYuDF0uWsUWjoza4rusK-eFaAN6ru0TLFPAWoqlAKN3_ELXEqsGeoQhkUuA4MM-Z8dKir_yi7xePsdVUvMtOiIhiqvYplPh_8n7SIuNrKCWz6oW0y9EigNpWRyFK41mxwQRFn1UkJ2Bl8BwEeogHjzX7d-3e5YXXUd6MfmYAA-lyPUptaTNpFwwXqLTWHLC367Riob_AmH7p2U_gvGPajYAgM5lUibPoQbYmDCgkUYO4FQBsxw7Kqi1fYpolSom8NOH7Femb01oe_b5uZU796uV7xOSep-QuYLFlXILmdQphteE6mKA6dJT3KAL_64oYWqh2cGPbbgM67ozEXmIj6YXVUKiEHlrzsao-367SKgJ_Zz1RI-X0P7oCGp10pwz-tRfx2OUkCqs2hzQ0OBJMR-uyaD1d2xRbd_0fuGRQemTAY6Hl9kQwg2f4v589tt6jPYs3AnVnPAckKWlYicD92I8BbYrqnioChU9euLEXnBIsH3Tj-BidVlmrBMUgM0lxSiHVHW07acdZVbrXA_7MwCR3DGxC3uj6p5o7jzgKnh-GXZDFQXSoAl7-SUzFbkk94pfCRU2WrUhdyLmls2rixO2Iph3Q2xaNUy4mtN1gkSYu0I6ayDZ69ysiJ6B8-sVgNkUWam-h8f-l3KJs5HI0KHkgXhNhKS7pat8AqI8DumAlAJEGqf4_bjv94el8cQm2ijR-h3eL5eCIGlaQ1nRdNbrP55eSHm_lo1bCbRMCl7tcf1peH6B_K-gD-eghOuOuKgPrw0VEokyBJWceQOetaoSZ3ZDbT_BFwKwteswJYur4CaW_HinAcKWLG8d_hRWx2m2lhxelQLSw_wi8_v8eXljebJ4KFOcpoQj9UeGbcbvy2HGKZS2iSBOWI877YLi__Q6_83bkZaTU3L6dhhDcCyElSrY61UaEMax32fpP6yvmnWHHsOFJ6DediGmIxBGZ-j5O8iJivPdkDVLmWeKKOwh3u3tQJ5Mdgx_hhO6Www6WRXyC4pqwhEYrVvIZylQUIj8D-JfRxqEH4_-bKx6CwxMytWcsFdvwVwyBvTEICUurfa7pPoI2fP4qJAsFXP12Eg2un6ZsTkjBVC5nmWmt1nuJ46l_6gm8JbWNWpgaE2_VMJkxb79Os=w1920-h945?auditContext=forDisplay",
+      "description": "Add a description for this game in games.json.",
+      "tags": [
+        "Action"
+      ]
+    },
+    {
+      "id": "game-3",
+      "name": "Game 3",
+      "url": "https://drive.google.com/uc?export=download&id=1i36JJaHzWp_DPjeOAE7v3pRmuATjvtqS",
+      "image": "https://lh3.googleusercontent.com/rd-d/ALs6j_G6DBarBEqnp3xAbCaKN8g93j5aM5IRLWBpOhJ1HWoQR3y0N3bdk4Xkrgsw5a49JhWGnX7mieO5HTHLhuCnKckRHN3FPBfqnICYk_yTvLU6WZEI4JnmHq-fYzbirWV8XBkLBnQCsQmJYkQN_vqraNGBkbYrOIXyxKr-ME3aRwcjDKgzlgXP0HN2EzKc7Eml0tdEjm1wT5OrbH56Jdwav5QUQafyWmcv-sOt-TY9RTnLSevRqNCKyW6o0lY36Q7-R5u6II2wE2pgParNn9rnDHzPfHoDQXAUFJwM3zWJASYGMpSOrdjrL0FPd2MhaYKHybVu7Tl65tKEHIG_pqHIYYnHOh09C__1h7aqBvcYr5tl-5l39QnYG6WX5WgSDE4ZsXUaKXKC5cacl0Ey_-Q5HppTklcQywCrsFkJuAU3oqiNX3nMLW2myN53Tbfbd2ZtitS-HnCgN63_SkzqqYog949Sh9cwplKsoMqfn-48ibz_jjrrsWp7LdPw9FmUyUJzHy4uchWvfg7M-VPdl4DxGWzowI8S0zRGVN0DC1px2r_ueCpYNGOr-qFZ4X5rDK1DFWLX2m8lLCSBCM0XvvNhiQCB-wIjA8axz2CfI5VUl67l3xCPAkTiorCAyxeqb2Rjl7z0d05S8pRepZzAA77vV-ugNIJSEN2MiWzeveCwABjnhVFAk2kPVCk_a0b0KY03x5rUiZ8UIbAt_Kd2MInnlA40fBFVMgTF7X4E7Xkw1vLWuQRjK3bbyG3SHm8n2xP1jOLZ7u0mj24fIZsjWH0zlV7P1cDrAS3pw-lYWg3O8GiOc13ivKIVybHKRj9o1uMyVKofKCWhwkgoRAyL6az-rD0RstwRWoqA8MXeMVwjI8l87tpgp8ndOe8HaFGO9Cz4cIxt2Gx3DGY1_9-MCZiQFdsZdm85OBUX-r57LfP50iZkrzpBuS2J_Z3PcuA6EOqKjgU-kN6CycboYy6oBrrCrzVISC-t9UZ_AO_fIRA-zvmRdewof0eEQWG_6DTnEbWYtgRGvHJp6ALH9IbiU9P3oGRcXwv_uY-CXStE0TJTKJUFf1EvfQCfswmSSxlz5Vl14QHOteJN_hjsYtxKRlilvV2TPzAzP_o7ZER44SYMUpYClku_6nXuoliBbMKqVUobtZszC9SzfNK8MYRlGwVc-568jBWGdhPJAk4ZrVRm2v305WxGeX7mqA9PkAy0dB_SS6zrPUIk=w1920-h945?auditContext=prefetch",
+      "description": "Add a description for this game in games.json.",
+      "tags": [
+        "Action"
+      ]
+    },
+    {
+      "id": "key-master",
+      "name": "Key Master",
+      "url": "https://sites.google.com/view/xvhb/games/key-master",
+      "image": "https://lh3.google.com/u/0/d/19-lJOlRxaLqZg3XOd5MtrGzJyVClVPM8=w1920-h945-iv1?auditContext=forDisplay",
+      "description": "Collect keys, unlock doors and find your way out.",
+      "tags": [
+        "Puzzle"
+      ]
+    },
+    {
+      "id": "taco-bell-survival",
+      "name": "Taco Bell Survival",
+      "url": "https://drive.google.com/uc?export=download&id=1LHZeYYZ9UZ-SqkaVXCTQ97OPK8xFD3kO",
+      "image": "https://lh3.google.com/u/0/d/1O-hzurcClaEVtzXA8eKK-Qf0wDo8e1a9=w1920-h945-iv1?auditContext=forDisplay",
+      "description": "Hold out as long as you can.",
+      "tags": [
+        "Survival"
+      ]
+    },
+    {
+      "id": "liam-doodle",
+      "name": "Liam Doodle",
+      "url": "https://sites.google.com/view/xvhb/games/liam-doodle",
+      "image": "https://lh3.google.com/u/0/d/1Dwz5TQuSkJxwHwHOebwiz0B04r7DXb-q=w1920-h945-iv2?auditContext=forDisplay",
+      "description": "Keep jumping and climb as high as you can.",
+      "tags": [
+        "Arcade"
+      ]
+    },
+    {
+      "id": "poop-simulator",
+      "name": "Poop Simulator",
+      "url": "https://sites.google.com/view/xvhb/games/game-simulator-realistic",
+      "image": "https://lh3.google.com/u/0/d/1aLRuR4DF_6t5ub29aA9veipBnqS3T9RY=w2000-h1624-iv1?auditContext=forDisplay",
+      "description": "A silly simulation game.",
+      "tags": [
+        "Simulation"
+      ]
+    }
+  ]
+}
